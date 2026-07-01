@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="bangladesh_button_name">Bangladesh</string>
+    <string name="india_button_name">India</string>
+    <string name="pakistan_button_name">Pakistan</string>
+    <string name="title_text">this is a title</string>
+    <string name="message_text">Do You Want To Exit</string>
+
+    <string name="bangladesh_textView_id">
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+    </string>
+    <string name="india_textView_id">
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+    </string>
+    <string name="pakistan_textView_id">
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+        my mother land is bangladesh.
+    </string>
+</resources>

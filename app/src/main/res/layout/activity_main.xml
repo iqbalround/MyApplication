@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:gravity="center"
+    android:background="@drawable/background_gradient"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/bangladesh_button_Id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="30sp"
+        android:drawableLeft="@drawable/bangladesh"
+        style="@style/Widget.AppCompat.Button.Colored"
+        android:text="@string/bangladesh_button_name">
+    </Button>
+    <Button
+        android:id="@+id/india_button_Id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        style="@style/Widget.AppCompat.Button.Colored"
+        android:textSize="30sp"
+        android:drawableLeft="@drawable/india"
+        android:text="@string/india_button_name">
+    </Button>
+    <Button
+        android:id="@+id/pakistan_button_Id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.AppCompat.Button.Colored"
+        android:textStyle="bold"
+        android:textSize="30sp"
+        android:text="@string/pakistan_button_name"
+        android:drawableLeft="@drawable/pakistan">
+
+    </Button>
+
+</LinearLayout>
